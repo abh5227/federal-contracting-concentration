@@ -4,9 +4,9 @@
 
 ## Abstract
 
-Studies of how much federal contract money goes to a few firms have focused on the Department of Defense. We found no comparable measure for the civilian agencies, every federal agency other than Defense, such as Veterans Affairs and NASA. We build one from every federal contract action on USAspending from fiscal year (FY) 2008 to FY2025. We split the actions into segments, one agency buying one product in one year, such as Veterans Affairs buying managed health care in FY2025. We score each segment with the Herfindahl-Hirschman Index (HHI), which the Justice Department and the Federal Trade Commission use to measure market concentration. A score above 2,500 counts as highly concentrated. FY2012 to FY2020 is the longest stretch of consistent product codes. Over it, the share of civilian contract dollars in highly concentrated segments rose from an average of 41% in the first three years to 44% in the last three. It has averaged 49% since FY2021. Veterans Affairs health care leads. Three of its segments, worth $44.0 billion together, are each 98% to 100% held by one company, UnitedHealth, McKesson and TriWest. By its competition code, concentrated money was competed about as often as other money. Two findings shape the next phase. Scores swing so much from year to year that many apparent rises look like chance. Part of the swing may come from contracts that commit several years of money at once, which the next phase will test. In addition, 81 large firms appear under two or more IDs in some years, even after each company is rolled up to its parent. That understates concentration in the markets they lead.
+Studies of how much federal contract money goes to a few firms have focused on the Department of Defense. We build a comparable measure for the civilian agencies from every contract action on USAspending, FY2008 to FY2025, 88.8 million rows. A market is one agency buying one kind of product in one year. We score each market with the Herfindahl-Hirschman Index and count a market above 2,500 as highly concentrated. Firms are grouped into families by who owned them each year, using dated ownership changes. The share of civilian contract dollars in highly concentrated markets rose from 38.5% in FY2012 to 54.6% in FY2025 (39.8% to 53.9% with the Department of Energy's site contracts set aside). The 18-year rise is larger than shuffled orders of the same years produce, and the same rise appears at cutoffs of 1,800, 2,000 and 3,000. By dollars, a few programs carry most of it: Veterans Affairs' community care network, where two firms run the regions, and Energy's site management contracts, whose rise before FY2020 is mostly a change of product code. Without Veterans Affairs the rise is less than half as large and could be chance. Counted market by market, more markets became more concentrated than chance would produce, though many swing up and back. Concentrated money was competed as often as other money. Incumbents won 47% of new-contract dollars outside construction projects, and the share of dollars in awards with a single offer rose from 28% to 32% after FY2017, mostly in FY2019 to FY2023. A market's starting concentration predicts most of which markets rise; its other traits add little.
 
-This abstract is from the first project report, October 2026.
+This abstract is from the final report, November 2026.
 
 ## Project summary from the proposal
 
@@ -30,8 +30,21 @@ The proposal, with its references, is `docs/proposal/proposal_v10.md` (PDF: `rep
 | `config/` | Flag rules, the decision log, published benchmarks, the glossary, and the research findings and sources |
 | `docs/` | The proposal, the integrity report, the research note, the glossary, a guide to the decision log, and notes on the data stages and the choice of source |
 | `reports/` | PDFs of those documents, the summary tables the figures, dashboard and proposal read, the exploration tables and figures, the first report and presentation 2 |
+| `reports/exploration/` | The final results: the share of civilian dollars in highly concentrated markets by year, the family key that groups firms by owner each year, the one-bid lines and the share of new-contract dollars incumbents kept, with the rules and edit log behind them |
 | `tools/` | Builders for the glossary, the research note's appendix and the 297-column guide, and an optional writing-rule checker |
 | `data/` | Not in git. The pipeline builds it on your machine. |
+
+## Final results
+
+The final report cites these five files most.
+
+- `reports/exploration/p60_results.csv`: the headline, the share of civilian dollars in markets above 2,500 by fiscal year under the fourth family key, with and without Energy's site contracts, and the checks run on it.
+- `reports/exploration/p61_one_bid_lines.csv`: the share of awards and dollars with a single offer, by year, for each line and estimate.
+- `reports/exploration/p62_kept_by_group.csv`: the share of new-contract dollars the incumbent kept, by group of purchases, with and without federally funded research centers.
+- `reports/edit_log.md`: a walk from the raw award rows to each headline number, one step per rule or fix, with the number before and after.
+- `reports/exploration/rules.json`: the definition of every rule, measure and term the code uses.
+
+The final presentation is `reports/presentations/final_presentation_concentration_v44.pdf`, with the PowerPoint file, `final_presentation_concentration_v44.pptx`, beside it.
 
 ## What you need
 
