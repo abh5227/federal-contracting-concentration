@@ -1,0 +1,148 @@
+venture,key,own_ids,net_fy2008_fy2025,partner_slot,partner,partner_name,from,to,stake_note,source,how_found
+Savannah River Nuclear Solutions LLC,SRNS,XLQ7CKUSQSD5,24216987650.57,1,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,2008-08-01,,,"R03; jv_partners_doe_2026-11-29.csv; D32 row 14; D04; also D32 row 14, R03",review answer and DOE partner list
+Savannah River Nuclear Solutions LLC,SRNS,XLQ7CKUSQSD5,24216987650.57,2,NKVZLJL93QT6,NORTHROP GRUMMAN SYSTEMS CORPORATION,2008-08-01,2011-03-31,,"R03; jv_partners_doe_2026-11-29.csv; D32 row 14; D04; also D32 row 14, R03",review answer and DOE partner list
+Savannah River Nuclear Solutions LLC,SRNS,XLQ7CKUSQSD5,24216987650.57,2,F9SDJAZFTLG6,HUNTINGTON INGALLS INDUSTRIES  INC.,2011-03-31,,,"R03; jv_partners_doe_2026-11-29.csv; D32 row 14; D04; also D32 row 14, R03",review answer and DOE partner list
+Savannah River Nuclear Solutions LLC,SRNS,XLQ7CKUSQSD5,24216987650.57,3,YBVGQEYENNM6,HONEYWELL INTERNATIONAL INC.,2008-08-01,2023-07,,"R03; jv_partners_doe_2026-11-29.csv; D32 row 14; D04; also D32 row 14, R03",review answer and DOE partner list
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,1,U6UJNTJ1VS17,URS CORPORATION,,2014-10-17,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,1,NACNFSZD87F6,AECOM,2014-10-17,2020-01-31,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,1,JSRNXGERS624,AMENTUM SERVICES  INC.,2020-01-31,FY2021,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,2,N7ANACSLKFH9,"CH2M HILL COMPANIES, LTD.",,2017-12-15,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,2,MKCAUUG2K7H6,JACOBS ENGINEERING GROUP INC.,2017-12-15,FY2021,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,3,JSRNXGERS624,AMENTUM SERVICES  INC.,FY2022,,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,4,MKCAUUG2K7H6,JACOBS PROJECT MANAGEMENT CO.,FY2022,2024-09-27,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,4,JSRNXGERS624,AMENTUM SERVICES  INC.,2024-09-27,,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Cleanup Oak Ridge LLC (UCOR),UCOR,CM39N6XPQF41; QHN6R6M114L7,6031019764.12,5,YBVGQEYENNM6,HONEYWELL INTERNATIONAL INC.,FY2022,,Jacobs' share Amentum's from 2024-09-27 (unconfirmed),"R13; R31; D04; also R13, R31",review answer
+United Launch Alliance LLC,ULA,MRQAVEBRXED5; XHAMULHCL9N3,28105690514.89,1,NU2UC8MX6NK1,THE BOEING COMPANY,,,50-50,"R14; D32 row 1; also D32 row 1, R14",review answer
+United Launch Alliance LLC,ULA,MRQAVEBRXED5; XHAMULHCL9N3,28105690514.89,2,ZFN2JJXBLZT3,LOCKHEED MARTIN CORPORATION,,,50-50,"R14; D32 row 1; also D32 row 1, R14",review answer
+Fluor-BWXT Portsmouth LLC,FBP,NG33LHHLGG15,4466486653.50,1,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,,,half each,"R17; D32 row 9; also D32 row 9, R17",review answer
+Fluor-BWXT Portsmouth LLC,FBP,NG33LHHLGG15,4466486653.50,2,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,half each,"R17; D32 row 9; also D32 row 9, R17",review answer
+Data Link Solutions LLC,DLS,PPVTFMDK1NN5,4060399442.24,1,E5K9VR2A1MW9,BAE SYSTEMS GCS INTERNATIONAL LIMITED,,,half each,"R18; D32 row 18; also D32 row 18, R18",review answer
+Data Link Solutions LLC,DLS,PPVTFMDK1NN5,4060399442.24,2,EGAVSJTA2D81,RAYTHEON COMPANY,,2018-11-26,half each,"R18; D32 row 18; also D32 row 18, R18",review answer
+Data Link Solutions LLC,DLS,PPVTFMDK1NN5,4060399442.24,2,PPLZG8J3N9D4,UNITED TECHNOLOGIES CORPORATION,2018-11-26,,half each,"R18; D32 row 18; also D32 row 18, R18",review answer
+Wastren - EnergX Mission Support LLC,WEMS,H7ZGLNNXQBZ9,163504934.75,1,HU6BG3BC2MN3,WASTREN ADVANTAGE  INC.,,2018-01-16,,R35 (partners read from the name); also R35,review answer
+Wastren - EnergX Mission Support LLC,WEMS,H7ZGLNNXQBZ9,163504934.75,1,ZJGLVCFSMQV3,WASTREN ADVANTAGE  INC.,2018-01-16,,,R35 (partners read from the name); also R35,review answer
+Wastren - EnergX Mission Support LLC,WEMS,H7ZGLNNXQBZ9,163504934.75,2,FSSUNP8UVL24,ENERGX TN  LLC,,,,R35 (partners read from the name); also R35,review answer
+B&W Technical Services Y-12 LLC (BWXT Y-12),BWY12,XDJBAL68ELM5,5775155967.62,1,K4VWZH85AA56,CB&I AREVA MOX SERVICES  LLC,,2010-07-30,,R55; jv_partners_doe_2026-11-29.csv; D04; also R55,review answer and DOE partner list
+B&W Technical Services Y-12 LLC (BWXT Y-12),BWY12,XDJBAL68ELM5,5775155967.62,1,CMT4S6G76QB5,BABCOCK & WILCOX COMPANY  THE,2010-07-30,2014-06-30,,R55; jv_partners_doe_2026-11-29.csv; D04; also R55,review answer and DOE partner list
+B&W Technical Services Y-12 LLC (BWXT Y-12),BWY12,XDJBAL68ELM5,5775155967.62,2,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,,2014-06-30,,R55; jv_partners_doe_2026-11-29.csv; D04; also R55,review answer and DOE partner list
+B&W Technical Services Pantex LLC,BWPX,EKKLXRPWKCF5,3480690899.27,1,K4VWZH85AA56,CB&I AREVA MOX SERVICES  LLC,,2010-07-30,a third each,R68 (the DOE partner list names B&W and Bechtel only); also R68,review answer
+B&W Technical Services Pantex LLC,BWPX,EKKLXRPWKCF5,3480690899.27,1,CMT4S6G76QB5,BABCOCK & WILCOX COMPANY  THE,2010-07-30,2014-07-01,a third each,R68 (the DOE partner list names B&W and Bechtel only); also R68,review answer
+B&W Technical Services Pantex LLC,BWPX,EKKLXRPWKCF5,3480690899.27,2,YBVGQEYENNM6,HONEYWELL INTERNATIONAL INC.,,2014-07-01,a third each,R68 (the DOE partner list names B&W and Bechtel only); also R68,review answer
+B&W Technical Services Pantex LLC,BWPX,EKKLXRPWKCF5,3480690899.27,3,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,,2014-07-01,a third each,R68 (the DOE partner list names B&W and Bechtel only); also R68,review answer
+CB&I AREVA MOX Services LLC,MOX,TLZNHU64FKL8,4488380413.74,1,QFZENG98JH37,"SHAW GROUP INC., THE",,2013-02-13,"known stakes: CB&I's side 70%, AREVA 30% (information only)","R67; R78; also R67, R78",review answer
+CB&I AREVA MOX Services LLC,MOX,TLZNHU64FKL8,4488380413.74,1,Y54PHRHBZ4M8,SHAW ENVIRONMENTAL & INFRASTRUCTURE  INC.,2013-02-13,2018-05-10,"known stakes: CB&I's side 70%, AREVA 30% (information only)","R67; R78; also R67, R78",review answer
+CB&I AREVA MOX Services LLC,MOX,TLZNHU64FKL8,4488380413.74,1,K4VWZH85AA56,CB&I AREVA MOX SERVICES  LLC,2018-05-10,,"known stakes: CB&I's side 70%, AREVA 30% (information only)","R67; R78; also R67, R78",review answer
+CB&I AREVA MOX Services LLC,MOX,TLZNHU64FKL8,4488380413.74,2,L9TQKDMNC5U5,COMMISSARIAT A ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,,"known stakes: CB&I's side 70%, AREVA 30% (information only)","R67; R78; also R67, R78",review answer
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,1,NUDGYLBB4S99,THE REGENTS OF THE UNIVERSITY OF CALIFORNIA,2006-06-01,2018-10-31,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,2,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,2006-06-01,2018-10-31,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,3,K4VWZH85AA56,CB&I AREVA MOX SERVICES  LLC,2006-06-01,2010-07-30,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,3,CMT4S6G76QB5,BABCOCK & WILCOX COMPANY  THE,2010-07-30,2018-10-31,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,4,U6UJNTJ1VS17,URS CORPORATION,2006-06-01,2014-10-17,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Los Alamos National Security LLC,LANS,GAZZGS3YV389,24194837900.86,4,NACNFSZD87F6,AECOM,2014-10-17,2018-10-31,unequal in the LLC agreement; even split is an approximation,jv_partners_doe_2026-11-29.csv,DOE partner list
+Triad National Security LLC,TRIAD,X7WUS5LRBQU3,29923263425.36,1,F125YU6SWK59,BATTELLE MEMORIAL INSTITUTE INC,2018-11-01,,equally owned,jv_partners_doe_2026-11-29.csv,DOE partner list
+Triad National Security LLC,TRIAD,X7WUS5LRBQU3,29923263425.36,2,NUDGYLBB4S99,THE REGENTS OF THE UNIVERSITY OF CALIFORNIA,2018-11-01,,equally owned,jv_partners_doe_2026-11-29.csv,DOE partner list
+Triad National Security LLC,TRIAD,X7WUS5LRBQU3,29923263425.36,3,HH6VX5XDL284,THE TEXAS A&M UNIVERSITY SYSTEM,2018-11-01,,equally owned,jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,1,NUDGYLBB4S99,THE REGENTS OF THE UNIVERSITY OF CALIFORNIA,2007-10-01,,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,2,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,2007-10-01,,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,3,K4VWZH85AA56,CB&I AREVA MOX SERVICES  LLC,2007-10-01,2010-07-30,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,3,CMT4S6G76QB5,BABCOCK & WILCOX COMPANY  THE,2010-07-30,,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,4,U6UJNTJ1VS17,URS CORPORATION,2007-10-01,2014-10-17,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,4,NACNFSZD87F6,AECOM,2014-10-17,2020-01-31,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Lawrence Livermore National Security LLC,LLNS,PM52LCJH72T9,37874639820.19,4,JSRNXGERS624,AMENTUM SERVICES  INC.,2020-01-31,,Battelle left out (sources disagree whether it is a member),jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,1,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,2014-07-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,2,ZFN2JJXBLZT3,LOCKHEED MARTIN CORPORATION,2014-07-01,2016-08-16,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,2,ZL41ERXMPAR3,SAIC  INC.,2016-08-16,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,3,GJVCPEBZV574,ALLIANT TECHSYSTEMS INC.,2014-07-01,2018-06-06,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,3,NKVZLJL93QT6,NORTHROP GRUMMAN CORPORATION,2018-06-06,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Consolidated Nuclear Security LLC,CNS,EWV8QKG1JUV7,31324767222.44,4,RC5DWNC4CP73,THE DAY & ZIMMERMANN GROUP INC,2014-07-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,1,U6UJNTJ1VS17,URS CORPORATION,2009-07-01,2014-10-17,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,1,NACNFSZD87F6,AECOM,2014-10-17,2020-01-31,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,1,JSRNXGERS624,AMENTUM SERVICES  INC.,2020-01-31,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,2,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,2009-07-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,3,EMYFRLWRHV25,BECHTEL NATIONAL  INC.,2009-07-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,4,N7ANACSLKFH9,"CH2M HILL COMPANIES, LTD.",2009-07-01,2017-12-15,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Savannah River Remediation LLC,SRR,MQVGANNMJDN6,6626030703.19,4,MKCAUUG2K7H6,JACOBS ENGINEERING GROUP INC.,2017-12-15,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Washington River Protection Solutions LLC,WRPS,CQE8EF6LB317,10568904771.54,1,U6UJNTJ1VS17,URS CORPORATION,2008-10-01,2014-10-17,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Washington River Protection Solutions LLC,WRPS,CQE8EF6LB317,10568904771.54,1,NACNFSZD87F6,AECOM,2014-10-17,2020-01-31,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Washington River Protection Solutions LLC,WRPS,CQE8EF6LB317,10568904771.54,1,JSRNXGERS624,AMENTUM SERVICES  INC.,2020-01-31,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Washington River Protection Solutions LLC,WRPS,CQE8EF6LB317,10568904771.54,2,LERZSE8XRHA1,ENERGY SOLUTIONS PERFORMANCE STRATEGIES  INC.,2008-10-01,2016-04-11,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Washington River Protection Solutions LLC,WRPS,CQE8EF6LB317,10568904771.54,2,ZNCYGKC2ENS5,ATKINS NORTH AMERICA  INC.,2016-04-11,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support Alliance LLC,MSA,KK28MBCGKCT6,3557405197.21,1,ZFN2JJXBLZT3,LOCKHEED MARTIN CORPORATION,2009-05,2016-08-16,Jacobs sold its interest to Leidos (February 2018),jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support Alliance LLC,MSA,KK28MBCGKCT6,3557405197.21,1,ZL41ERXMPAR3,SAIC  INC.,2016-08-16,2020-11,Jacobs sold its interest to Leidos (February 2018),jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support Alliance LLC,MSA,KK28MBCGKCT6,3557405197.21,2,MKCAUUG2K7H6,JACOBS PROJECT MANAGEMENT CO.,2009-05,2018-02,Jacobs sold its interest to Leidos (February 2018),jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support Alliance LLC,MSA,KK28MBCGKCT6,3557405197.21,3,H4H3J7SJCT76,CENTERRA GROUP  LLC,2009-05,2020-11,Jacobs sold its interest to Leidos (February 2018),jv_partners_doe_2026-11-29.csv,DOE partner list
+Hanford Mission Integration Solutions LLC,HMIS,X2KSLTU1CM33,2343614853.98,1,ZL41ERXMPAR3,LEIDOS  INC.,2020-11,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Hanford Mission Integration Solutions LLC,HMIS,X2KSLTU1CM33,2343614853.98,2,FUX8UNJEAXV8,CENTERRA GROUP  LLC,2020-11,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Hanford Mission Integration Solutions LLC,HMIS,X2KSLTU1CM33,2343614853.98,3,FFCMDLMXRK49,THE PARSONS CORPORATION,2020-11,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+National Security Technologies LLC,NSTEC,Y24XTJPR5996,4821369247.11,1,NKVZLJL93QT6,NORTHROP GRUMMAN SYSTEMS CORPORATION,2006-07,2017-11-30,,jv_partners_doe_2026-11-29.csv,DOE partner list
+National Security Technologies LLC,NSTEC,Y24XTJPR5996,4821369247.11,2,NACNFSZD87F6,AECOM,2006-07,2017-11-30,,jv_partners_doe_2026-11-29.csv,DOE partner list
+National Security Technologies LLC,NSTEC,Y24XTJPR5996,4821369247.11,3,N7ANACSLKFH9,"CH2M HILL COMPANIES, LTD.",2006-07,2017-12-15,,jv_partners_doe_2026-11-29.csv,DOE partner list
+National Security Technologies LLC,NSTEC,Y24XTJPR5996,4821369247.11,3,MKCAUUG2K7H6,JACOBS ENGINEERING GROUP INC.,2017-12-15,2017-11-30,,jv_partners_doe_2026-11-29.csv,DOE partner list
+National Security Technologies LLC,NSTEC,Y24XTJPR5996,4821369247.11,4,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,2006-07,2017-11-30,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support and Test Services LLC,MSTS,YSYZHPCG4XB3,6708397725.60,1,YBVGQEYENNM6,HONEYWELL INTERNATIONAL INC.,2017-12-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support and Test Services LLC,MSTS,YSYZHPCG4XB3,6708397725.60,2,MKCAUUG2K7H6,JACOBS PROJECT MANAGEMENT CO.,2017-12-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Mission Support and Test Services LLC,MSTS,YSYZHPCG4XB3,6708397725.60,3,F9SDJAZFTLG6,HUNTINGTON INGALLS INDUSTRIES  INC.,2017-12-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Nuclear Waste Partnership LLC,NWP,JA12NCN424K3,2822125156.78,1,U6UJNTJ1VS17,URS CORPORATION,2012-10-01,2014-10-17,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Nuclear Waste Partnership LLC,NWP,JA12NCN424K3,2822125156.78,1,NACNFSZD87F6,AECOM,2014-10-17,2020-01-31,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Nuclear Waste Partnership LLC,NWP,JA12NCN424K3,2822125156.78,1,JSRNXGERS624,AMENTUM SERVICES  INC.,2020-01-31,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Nuclear Waste Partnership LLC,NWP,JA12NCN424K3,2822125156.78,2,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,2012-10-01,,,jv_partners_doe_2026-11-29.csv,DOE partner list
+Newport News Nuclear BWXT Los Alamos LLC (N3B),N3B,G6XGNM6YH9D4,1603970936.53,1,F9SDJAZFTLG6,HUNTINGTON INGALLS INDUSTRIES  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Newport News Nuclear BWXT Los Alamos LLC (N3B),N3B,G6XGNM6YH9D4,1603970936.53,2,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Savannah River Mission Completion LLC,SRMC,C32KCWJ94LY8,3413658662.52,1,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Savannah River Mission Completion LLC,SRMC,C32KCWJ94LY8,3413658662.52,2,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Savannah River Mission Completion LLC,SRMC,C32KCWJ94LY8,3413658662.52,3,JSRNXGERS624,AMENTUM SERVICES  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Hanford Tank Waste Operations & Closure LLC,H2C,S3NQNFD3YS43,797035009.24,1,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Hanford Tank Waste Operations & Closure LLC,H2C,S3NQNFD3YS43,797035009.24,2,JSRNXGERS624,AMENTUM SERVICES  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Hanford Tank Waste Operations & Closure LLC,H2C,S3NQNFD3YS43,797035009.24,3,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Central Plateau Cleanup Company LLC,CPCCO,J4TDNRDMRMZ3; QEMLRQA7PLG4,22342136942.75,1,JSRNXGERS624,AMENTUM SERVICES  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Central Plateau Cleanup Company LLC,CPCCO,J4TDNRDMRMZ3; QEMLRQA7PLG4,22342136942.75,2,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Central Plateau Cleanup Company LLC,CPCCO,J4TDNRDMRMZ3; QEMLRQA7PLG4,22342136942.75,3,ZNCYGKC2ENS5,ATKINS NORTH AMERICA  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+West Valley Cleanup Alliance LLC,WVCA,Z5KTE27LY8M1,40643286.00,1,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+West Valley Cleanup Alliance LLC,WVCA,Z5KTE27LY8M1,40643286.00,2,MKCAUUG2K7H6,JACOBS PROJECT MANAGEMENT CO.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+West Valley Cleanup Alliance LLC,WVCA,Z5KTE27LY8M1,40643286.00,3,NEW:GEOSYNTEC CONSULTANTS,GEOSYNTEC CONSULTANTS,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Strategic Storage Partners LLC,SSP,SJ65WNKH1WA4,499992.00,1,HADHKAL556J5,SHAW ENVIRONMENTAL  INC.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Strategic Storage Partners LLC,SSP,SJ65WNKH1WA4,499992.00,2,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+PanTeXas Deterrence LLC,PTX,SPG7J8395CJ5,1934935366.60,1,CMT4S6G76QB5,NUCLEAR FUEL SERVICES INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+PanTeXas Deterrence LLC,PTX,SPG7J8395CJ5,1934935366.60,2,MFA3GM9L8X58,FLUOR MARINE PROPULSION  LLC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+PanTeXas Deterrence LLC,PTX,SPG7J8395CJ5,1934935366.60,3,RC5DWNC4CP73,THE DAY & ZIMMERMANN GROUP INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+PanTeXas Deterrence LLC,PTX,SPG7J8395CJ5,1934935366.60,4,HH6VX5XDL284,THE TEXAS A&M UNIVERSITY SYSTEM,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Idaho Environmental Coalition LLC,IEC,LQ5ZLNE3EM27,1990021214.18,1,MKCAUUG2K7H6,JACOBS PROJECT MANAGEMENT CO.,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Idaho Environmental Coalition LLC,IEC,LQ5ZLNE3EM27,1990021214.18,2,NEW:NORTH WIND PORTAGE,NORTH WIND PORTAGE,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Brookhaven Science Associates LLC,BSA,R85KZ9JP3NM3,12075067567.61,1,F125YU6SWK59,BATTELLE MEMORIAL INSTITUTE INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Brookhaven Science Associates LLC,BSA,R85KZ9JP3NM3,12075067567.61,2,NEW:RESEARCH FOUNDATION FOR SUNY,RESEARCH FOUNDATION FOR SUNY,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Alliance for Sustainable Energy LLC,ASE,DVGLNXBURMP3,10300069016.25,1,F125YU6SWK59,BATTELLE MEMORIAL INSTITUTE INC,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Alliance for Sustainable Energy LLC,ASE,DVGLNXBURMP3,10300069016.25,2,NEW:MRIGLOBAL,MRIGLOBAL,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Fermi Research Alliance LLC / Fermi Forward Discovery Group LLC,FERMI,E1EUJL3KLKX5; NW2RJN8TQQW1; VLS6K3EVCMW5,9688091963.00,1,NEW:UNIVERSITY OF CHICAGO,UNIVERSITY OF CHICAGO,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Fermi Research Alliance LLC / Fermi Forward Discovery Group LLC,FERMI,E1EUJL3KLKX5; NW2RJN8TQQW1; VLS6K3EVCMW5,9688091963.00,2,NEW:UNIVERSITIES RESEARCH ASSOCIATION,UNIVERSITIES RESEARCH ASSOCIATION,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Jefferson Science Associates LLC / SURATech LLC,JSA,MTWLVRJR54N7,3003771844.81,1,NEW:SOUTHEASTERN UNIVERSITIES RESEARCH ASSOCIATION,SOUTHEASTERN UNIVERSITIES RESEARCH ASSOCIATION,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+Jefferson Science Associates LLC / SURATech LLC,JSA,MTWLVRJR54N7,3003771844.81,2,NEW:VIRGINIA TECH,VIRGINIA TECH,,,,"p58_doe_site_contracts.csv (DOE's lists), checked by hand",DOE site list
+RAYTHEON/LOCKHEED MARTIN JAVELIN JOINT VENTURE,,WGB7GAKM7A68,8992337454.75,,,,,,,,"found by name (a candidate, not used until checked)"
+"BECHTEL PARSONS BLUE GRASS, A JOINT VENTURE",,DS75LBB3UZJ6,5230200035.85,,,,,,,,"found by name (a candidate, not used until checked)"
+INTUITIVE RESEARCH AND TECHNOLOGY CORPORATION,,M227DFMCJY67,3599442566.86,,,,,,,,"found by name (a candidate, not used until checked)"
+BCCG A JOINT VENTURE,,VNQTYNAV9C25,3414212891.00,,,,,,,,"found by name (a candidate, not used until checked)"
+MANTECH TELECOMMUNICATIONS AND INFORMATION SYSTEMS CORPORATION,,TLG2A5JNJ2N1,3297715309.85,,,,,,,,"found by name (a candidate, not used until checked)"
+DRAGADOS/HAWAIIAN DREDGING/ORION JV,,E8AXVANBZBD4,2724412768.15,,,,,,,,"found by name (a candidate, not used until checked)"
+MANTECH TSG-2 JOINT VENTURE,,V9KKND8S1KJ3,2349628205.46,,,,,,,,"found by name (a candidate, not used until checked)"
+WASHINGTON GROUP/ALBERICI JOINT VENTURE,,MUSXVFYMGC14,1648239111.02,,,,,,,,"found by name (a candidate, not used until checked)"
+ARCHER WESTERN FEDERAL JV,,C277DHXWNTU9,1564868658.54,,,,,,,,"found by name (a candidate, not used until checked)"
+KIEWIT-TURNER A JOINT VENTURE,,W8F9CKD8QJQ6,1452928195.36,,,,,,,,"found by name (a candidate, not used until checked)"
+CLARK/BALFOUR BEATTY NGA A JOINT VENTURE,,NN9DNNPKKMX9,1391788456.00,,,,,,,,"found by name (a candidate, not used until checked)"
+"BALFOUR BEATTY/DPR/BIG-D, A JOINT VENTURE",,LBY5FXN2HKA5,1259156293.00,,,,,,,,"found by name (a candidate, not used until checked)"
+"TRUMBULL CORPORATION AND BRAYMAN CONSTRUCTION CORPORATION, A JOINT VENTURE",,K8T9HADURNM9,1160250898.96,,,,,,,,"found by name (a candidate, not used until checked)"
+"GULF INTRACOASTAL CONSTRUCTORS, A JOINT VENTURE",,X5BMFHGF7MD9,1091129786.56,,,,,,,,"found by name (a candidate, not used until checked)"
+BARNARD SPENCER JOINT VENTURE,,US79M57E8DT9,1072512469.00,,,,,,,,"found by name (a candidate, not used until checked)"
+"CLARK-MCCARTHY HEALTHCARE PARTNERS, A JOINT VENTURE",,FLLTY3SH3K95,1060524132.54,,,,,,,,"found by name (a candidate, not used until checked)"
+MCCARTHY MORTENSON NBAF A JOINT VENTURE,,L4RCZFWSAXA8,1057506675.30,,,,,,,,"found by name (a candidate, not used until checked)"
+WALSH - TURNER JV II,,MKEHYFKZMB23,941667506.00,,,,,,,,"found by name (a candidate, not used until checked)"
+BLACK CONSTRUCTION-TUTOR PERINI JV,,DGZWLYKTUN57,860575379.15,,,,,,,,"found by name (a candidate, not used until checked)"
+"CLARK/BALFOUR BEATTY, A JOINT VENTURE",,WU78VGYKTCP5,859270282.00,,,,,,,,"found by name (a candidate, not used until checked)"
+ARCTEC ALASKA JV,,R9C5LKTQWGG1,835568693.64,,,,,,,,"found by name (a candidate, not used until checked)"
+VIRGINIA ELECTRIC AND POWER COMPANY,,J9WWNK22SHT8,776278464.28,,,,,,,,"found by name (a candidate, not used until checked)"
+MCCARTHY HITT - NEXT NGA WEST JV,,GAXVL2BNV329,767127365.98,,,,,,,,"found by name (a candidate, not used until checked)"
+"CLARK / HUNT, JOINT VENTURE",,YWTLN8KNNND5,761416990.16,,,,,,,,"found by name (a candidate, not used until checked)"
+"PCCP CONSTRUCTORS, A JOINT VENTURE",,EH4ZBML6JND3,756605233.68,,,,,,,,"found by name (a candidate, not used until checked)"
+CADDELL-NAN A JOINT VENTURE,,STM7MM7C68J4,721325659.48,,,,,,,,"found by name (a candidate, not used until checked)"
+AICI-ARCHIRODON JV LLC,,L97CE2NYYTG9,690735121.86,,,,,,,,"found by name (a candidate, not used until checked)"
+BAH - ICM JV,,M8S7BSXSJZS4,657198343.01,,,,,,,,"found by name (a candidate, not used until checked)"
+"COMPASS PTS JV, THE",,MLM4M59B4A57,643701537.69,,,,,,,,"found by name (a candidate, not used until checked)"
+MANHATTAN TORCON A JOINT VENTURE,,H2XDLQNPZH11,638584020.91,,,,,,,,"found by name (a candidate, not used until checked)"

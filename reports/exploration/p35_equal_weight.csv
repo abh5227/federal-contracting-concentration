@@ -1,0 +1,12 @@
+measure,windows,weights,markets_early,markets_late,first_window_level,second_window_level,change_points,money_moving,markets_changing,markets_appearing_or_ending,lines,rising_pct,falling_pct
+midpoint split,FY2012 to FY2014 against FY2018 to FY2020,"dollars, all markets",22108,19232,37.637,41.558,3.922,0.614,2.675,0.633,,,
+midpoint split,FY2012 to FY2014 against FY2018 to FY2020,"dollars, markets with at least $10,000,000",2169,2334,36.401,40.774,4.373,2.583,2.035,-0.246,,,
+midpoint split,FY2012 to FY2014 against FY2018 to FY2020,"equal, markets with at least $10,000,000",2169,2334,54.947,59.113,4.166,-2.395,1.244,5.317,,,
+midpoint split,FY2012 to FY2014 against FY2023 to FY2025,"dollars, all markets",22108,17699,37.637,48.537,10.901,2.786,7.049,1.066,,,
+midpoint split,FY2012 to FY2014 against FY2023 to FY2025,"dollars, markets with at least $10,000,000",2169,2734,36.401,47.915,11.514,4.367,6.592,0.555,,,
+midpoint split,FY2012 to FY2014 against FY2023 to FY2025,"equal, markets with at least $10,000,000",2169,2734,54.947,62.376,7.429,-6.410,3.517,10.322,,,
+midpoint split,FY2018 to FY2020 against FY2023 to FY2025,"dollars, all markets",19232,17699,41.558,48.537,6.979,4.781,0.483,1.715,,,
+midpoint split,FY2018 to FY2020 against FY2023 to FY2025,"dollars, markets with at least $10,000,000",2334,2734,40.774,47.915,7.141,5.948,0.360,0.834,,,
+midpoint split,FY2018 to FY2020 against FY2023 to FY2025,"equal, markets with at least $10,000,000",2334,2734,59.113,62.376,3.263,-5.741,2.079,6.925,,,
+"lines at 500 points, averaged, FY2012 to FY2025",,equal,,,,,,,,,4979,47.28,27.88
+"lines at 500 points, averaged, FY2012 to FY2025",,dollars,,,,,,,,,4979,27.24,21.32

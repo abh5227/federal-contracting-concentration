@@ -1,0 +1,129 @@
+version,kind,group,pairs,dollars,dollars_without_ffrdcs,pct_of_lockin_dollars,pairs_passing_the_filters_dollars,lockin_share_of_passing_dollars_pct,pairs_without_ffrdcs
+"third key (B-016's rules, fixed tie-breaks)",all,all groups,117678,304964498141.56,275662222100.42,100.0,1057579768626.48,28.84,
+"third key (B-016's rules, fixed tie-breaks)",uniqueness,seasonal,334,185266467.08,185266467.08,0.06,,,334
+"third key (B-016's rules, fixed tie-breaks)",uniqueness,services,20642,56081439804.66,55794758848.27,18.39,,,20562
+"third key (B-016's rules, fixed tie-breaks)",uniqueness,supplies,10670,19035941199.35,19035941199.35,6.24,,,10670
+"third key (B-016's rules, fixed tie-breaks)",switching cost,seasonal,46,64941282.24,64941282.24,0.02,,,46
+"third key (B-016's rules, fixed tie-breaks)",switching cost,services,7208,20349714639.75,20349314168.7,6.67,,,7207
+"third key (B-016's rules, fixed tie-breaks)",switching cost,supplies,3674,4396084279.84,4396084279.84,1.44,,,3674
+"third key (B-016's rules, fixed tie-breaks)",brand name,seasonal,12,3994994.01,3994994.01,0.0,,,12
+"third key (B-016's rules, fixed tie-breaks)",brand name,services,113,147489100.61,147489100.61,0.05,,,113
+"third key (B-016's rules, fixed tie-breaks)",brand name,supplies,236,1005719594.94,1005719594.94,0.33,,,236
+"third key (B-016's rules, fixed tie-breaks)",time,seasonal,86,48082464.97,48082464.97,0.02,,,86
+"third key (B-016's rules, fixed tie-breaks)",time,services,3907,16047500278.95,16038290275.68,5.26,,,3906
+"third key (B-016's rules, fixed tie-breaks)",time,supplies,1635,7013280387.44,7013280387.44,2.3,,,1635
+"third key (B-016's rules, fixed tie-breaks)",essential R&D capability,services,2734,31113686715.97,2778916199.85,10.2,,,1269
+"third key (B-016's rules, fixed tie-breaks)",essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+"third key (B-016's rules, fixed tie-breaks)","competed, one offer",seasonal,537,382382188.8,382382188.8,0.13,,,537
+"third key (B-016's rules, fixed tie-breaks)","competed, one offer",services,27645,92414525905.2,91769732990.57,30.3,,,27637
+"third key (B-016's rules, fixed tie-breaks)","competed, one offer",supplies,14337,18743870876.69,18743870876.69,6.15,,,14337
+"third key (B-016's rules, fixed tie-breaks)",other or blank,seasonal,400,227275967.03,227275967.03,0.07,,,400
+"third key (B-016's rules, fixed tie-breaks)",other or blank,services,17624,31780866127.82,31754444948.14,10.42,,,17611
+"third key (B-016's rules, fixed tie-breaks)",other or blank,supplies,5837,5916688916.21,5916688916.21,1.94,,,5837
+1. fourth key with family shares,all,all groups,118854,313450925540.79,284148649499.65,100.0,1085947193021.52,28.86,
+1. fourth key with family shares,uniqueness,seasonal,341,192854686.39,192854686.39,0.06,,,341
+1. fourth key with family shares,uniqueness,services,20905,58617264976.54,58330584020.15,18.7,,,20825
+1. fourth key with family shares,uniqueness,supplies,10801,18623712433.94,18623712433.94,5.94,,,10801
+1. fourth key with family shares,switching cost,seasonal,46,64850653.43,64850653.43,0.02,,,46
+1. fourth key with family shares,switching cost,services,7257,20692107987.16,20691707516.11,6.6,,,7256
+1. fourth key with family shares,switching cost,supplies,3714,4738602532.98,4738602532.98,1.51,,,3714
+1. fourth key with family shares,brand name,seasonal,12,3994994.01,3994994.01,0.0,,,12
+1. fourth key with family shares,brand name,services,120,160235380.39,160235380.39,0.05,,,120
+1. fourth key with family shares,brand name,supplies,240,1006893343.54,1006893343.54,0.32,,,240
+1. fourth key with family shares,time,seasonal,85,43367727.85,43367727.85,0.01,,,85
+1. fourth key with family shares,time,services,3943,16087249532.1,16078039528.83,5.13,,,3942
+1. fourth key with family shares,time,supplies,1662,7189037739.26,7189037739.26,2.29,,,1662
+1. fourth key with family shares,essential R&D capability,services,2735,31111786690.19,2777016174.07,9.93,,,1270
+1. fourth key with family shares,essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+1. fourth key with family shares,"competed, one offer",seasonal,524,373799336.24,373799336.24,0.12,,,524
+1. fourth key with family shares,"competed, one offer",services,27948,93669989572.8,93025196658.17,29.88,,,27940
+1. fourth key with family shares,"competed, one offer",supplies,14472,19914023564.3,19914023564.3,6.35,,,14472
+1. fourth key with family shares,other or blank,seasonal,393,210411333.14,210411333.14,0.07,,,393
+1. fourth key with family shares,other or blank,services,17755,34753907327.81,34727486148.13,11.09,,,17742
+1. fourth key with family shares,other or blank,supplies,5900,5991088778.72,5991088778.72,1.91,,,5900
+2. full roll-up (Decision 50),all,all groups,118854,313450925540.78,284148649499.65,100.0,1085947193021.52,28.86,
+2. full roll-up (Decision 50),uniqueness,seasonal,341,192854686.39,192854686.39,0.06,,,341
+2. full roll-up (Decision 50),uniqueness,services,20905,58617264976.54,58330584020.15,18.7,,,20825
+2. full roll-up (Decision 50),uniqueness,supplies,10801,18623712433.94,18623712433.94,5.94,,,10801
+2. full roll-up (Decision 50),switching cost,seasonal,46,64850653.43,64850653.43,0.02,,,46
+2. full roll-up (Decision 50),switching cost,services,7257,20692107987.16,20691707516.11,6.6,,,7256
+2. full roll-up (Decision 50),switching cost,supplies,3714,4738602532.98,4738602532.98,1.51,,,3714
+2. full roll-up (Decision 50),brand name,seasonal,12,3994994.01,3994994.01,0.0,,,12
+2. full roll-up (Decision 50),brand name,services,120,160235380.39,160235380.39,0.05,,,120
+2. full roll-up (Decision 50),brand name,supplies,240,1006893343.54,1006893343.54,0.32,,,240
+2. full roll-up (Decision 50),time,seasonal,85,43367727.85,43367727.85,0.01,,,85
+2. full roll-up (Decision 50),time,services,3943,16087249532.1,16078039528.83,5.13,,,3942
+2. full roll-up (Decision 50),time,supplies,1662,7189037739.26,7189037739.26,2.29,,,1662
+2. full roll-up (Decision 50),essential R&D capability,services,2735,31111786690.19,2777016174.07,9.93,,,1270
+2. full roll-up (Decision 50),essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+2. full roll-up (Decision 50),"competed, one offer",seasonal,524,373799336.24,373799336.24,0.12,,,524
+2. full roll-up (Decision 50),"competed, one offer",services,27948,93669989572.8,93025196658.17,29.88,,,27940
+2. full roll-up (Decision 50),"competed, one offer",supplies,14472,19914023564.3,19914023564.3,6.35,,,14472
+2. full roll-up (Decision 50),other or blank,seasonal,393,210411333.14,210411333.14,0.07,,,393
+2. full roll-up (Decision 50),other or blank,services,17755,34753907327.81,34727486148.13,11.09,,,17742
+2. full roll-up (Decision 50),other or blank,supplies,5900,5991088778.72,5991088778.72,1.91,,,5900
+3. the wrong predecessor (Decision 27),all,all groups,121726,318002498904.49,288700222863.36,100.0,1117627131197.88,28.45,
+3. the wrong predecessor (Decision 27),uniqueness,seasonal,360,204258692.04,204258692.04,0.06,,,360
+3. the wrong predecessor (Decision 27),uniqueness,services,21197,59040933311.26,58754252354.87,18.57,,,21117
+3. the wrong predecessor (Decision 27),uniqueness,supplies,11215,19793859945.76,19793859945.76,6.22,,,11215
+3. the wrong predecessor (Decision 27),switching cost,seasonal,48,65377259.95,65377259.95,0.02,,,48
+3. the wrong predecessor (Decision 27),switching cost,services,7330,21110604316.79,21110203845.74,6.64,,,7329
+3. the wrong predecessor (Decision 27),switching cost,supplies,3853,4846546651.93,4846546651.93,1.52,,,3853
+3. the wrong predecessor (Decision 27),brand name,seasonal,13,4924959.01,4924959.01,0.0,,,13
+3. the wrong predecessor (Decision 27),brand name,services,121,160401227.89,160401227.89,0.05,,,121
+3. the wrong predecessor (Decision 27),brand name,supplies,257,1014057211.34,1014057211.34,0.32,,,257
+3. the wrong predecessor (Decision 27),time,seasonal,101,51702367.44,51702367.44,0.02,,,101
+3. the wrong predecessor (Decision 27),time,services,4011,16145342547.12,16136132543.85,5.08,,,4010
+3. the wrong predecessor (Decision 27),time,supplies,1768,7548984187.62,7548984187.62,2.37,,,1768
+3. the wrong predecessor (Decision 27),essential R&D capability,services,2740,31122534507.33,2787763991.21,9.79,,,1275
+3. the wrong predecessor (Decision 27),essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+3. the wrong predecessor (Decision 27),"competed, one offer",seasonal,550,389844937.88,389844937.88,0.12,,,550
+3. the wrong predecessor (Decision 27),"competed, one offer",services,28314,94301173249.12,93656380334.49,29.65,,,28306
+3. the wrong predecessor (Decision 27),"competed, one offer",supplies,15198,20558665537.13,20558665537.13,6.46,,,15198
+3. the wrong predecessor (Decision 27),other or blank,seasonal,426,232886776.2,232886776.2,0.07,,,426
+3. the wrong predecessor (Decision 27),other or blank,services,18073,35236370303.51,35209949123.83,11.08,,,18060
+3. the wrong predecessor (Decision 27),other or blank,supplies,6150,6168283965.18,6168283965.18,1.94,,,6150
+4. B-016's routine items (Decision 31),all,all groups,121726,318002498904.5,288700222863.36,100.0,1117627131197.88,28.45,
+4. B-016's routine items (Decision 31),uniqueness,seasonal,469,335506760.39,335506760.39,0.11,,,469
+4. B-016's routine items (Decision 31),uniqueness,services,21148,58973645030.14,58686964073.75,18.55,,,21068
+4. B-016's routine items (Decision 31),uniqueness,supplies,11155,19729900158.53,19729900158.53,6.2,,,11155
+4. B-016's routine items (Decision 31),switching cost,seasonal,86,64610261.06,64610261.06,0.02,,,86
+4. B-016's routine items (Decision 31),switching cost,services,7347,21146636096.99,21146235625.94,6.65,,,7346
+4. B-016's routine items (Decision 31),switching cost,supplies,3798,4811281870.62,4811281870.62,1.51,,,3798
+4. B-016's routine items (Decision 31),brand name,seasonal,8,5026194.57,5026194.57,0.0,,,8
+4. B-016's routine items (Decision 31),brand name,services,122,160851228.75,160851228.75,0.05,,,122
+4. B-016's routine items (Decision 31),brand name,supplies,261,1013505974.92,1013505974.92,0.32,,,261
+4. B-016's routine items (Decision 31),time,seasonal,118,454091820.51,454091820.51,0.14,,,118
+4. B-016's routine items (Decision 31),time,services,4014,16147786197.55,16138576194.28,5.08,,,4013
+4. B-016's routine items (Decision 31),time,supplies,1748,7144151084.12,7144151084.12,2.25,,,1748
+4. B-016's routine items (Decision 31),essential R&D capability,seasonal,1,554332.14,554332.14,0.0,,,1
+4. B-016's routine items (Decision 31),essential R&D capability,services,2739,31121980175.19,2787209659.07,9.79,,,1274
+4. B-016's routine items (Decision 31),essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+4. B-016's routine items (Decision 31),"competed, one offer",seasonal,796,1501748558.9,1501748558.9,0.47,,,796
+4. B-016's routine items (Decision 31),"competed, one offer",services,28262,94246506431.94,93601713517.31,29.64,,,28254
+4. B-016's routine items (Decision 31),"competed, one offer",supplies,15004,19501428733.29,19501428733.29,6.13,,,15004
+4. B-016's routine items (Decision 31),other or blank,seasonal,444,245577966.93,245577966.93,0.08,,,444
+4. B-016's routine items (Decision 31),other or blank,services,18064,35233732686.91,35207311507.23,11.08,,,18051
+4. B-016's routine items (Decision 31),other or blank,supplies,6141,6158230391.05,6158230391.05,1.94,,,6141
+5. state student-loan agencies count as firms (Decision 29),all,all groups,121726,318002498904.5,288700222863.36,100.0,1117627131197.88,28.45,
+5. state student-loan agencies count as firms (Decision 29),uniqueness,seasonal,469,335506760.39,335506760.39,0.11,,,469
+5. state student-loan agencies count as firms (Decision 29),uniqueness,services,21148,58973645030.14,58686964073.75,18.55,,,21068
+5. state student-loan agencies count as firms (Decision 29),uniqueness,supplies,11155,19729900158.53,19729900158.53,6.2,,,11155
+5. state student-loan agencies count as firms (Decision 29),switching cost,seasonal,86,64610261.06,64610261.06,0.02,,,86
+5. state student-loan agencies count as firms (Decision 29),switching cost,services,7347,21146636096.99,21146235625.94,6.65,,,7346
+5. state student-loan agencies count as firms (Decision 29),switching cost,supplies,3798,4811281870.62,4811281870.62,1.51,,,3798
+5. state student-loan agencies count as firms (Decision 29),brand name,seasonal,8,5026194.57,5026194.57,0.0,,,8
+5. state student-loan agencies count as firms (Decision 29),brand name,services,122,160851228.75,160851228.75,0.05,,,122
+5. state student-loan agencies count as firms (Decision 29),brand name,supplies,261,1013505974.92,1013505974.92,0.32,,,261
+5. state student-loan agencies count as firms (Decision 29),time,seasonal,118,454091820.51,454091820.51,0.14,,,118
+5. state student-loan agencies count as firms (Decision 29),time,services,4014,16147786197.55,16138576194.28,5.08,,,4013
+5. state student-loan agencies count as firms (Decision 29),time,supplies,1748,7144151084.12,7144151084.12,2.25,,,1748
+5. state student-loan agencies count as firms (Decision 29),essential R&D capability,seasonal,1,554332.14,554332.14,0.0,,,1
+5. state student-loan agencies count as firms (Decision 29),essential R&D capability,services,2739,31121980175.19,2787209659.07,9.79,,,1274
+5. state student-loan agencies count as firms (Decision 29),essential R&D capability,supplies,1,5746950.0,5746950.0,0.0,,,1
+5. state student-loan agencies count as firms (Decision 29),"competed, one offer",seasonal,796,1501748558.9,1501748558.9,0.47,,,796
+5. state student-loan agencies count as firms (Decision 29),"competed, one offer",services,28262,94246506431.94,93601713517.31,29.64,,,28254
+5. state student-loan agencies count as firms (Decision 29),"competed, one offer",supplies,15004,19501428733.29,19501428733.29,6.13,,,15004
+5. state student-loan agencies count as firms (Decision 29),other or blank,seasonal,444,245577966.93,245577966.93,0.08,,,444
+5. state student-loan agencies count as firms (Decision 29),other or blank,services,18064,35233732686.91,35207311507.23,11.08,,,18051
+5. state student-loan agencies count as firms (Decision 29),other or blank,supplies,6141,6158230391.05,6158230391.05,1.94,,,6141

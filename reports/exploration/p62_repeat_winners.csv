@@ -1,0 +1,70 @@
+table,version,ffrdcs,share_of_project_dollars_pct,dollars_in_repeat_runs,project_dollars,runs,projects_in_runs,fiscal_year,rank,firm_name_in_first_year,family_id,office,product_code,projects_won,one_offer_or_not_competed,share_of_office_code_project_dollars_pct,first_fiscal_year,last_fiscal_year,set_aside_types_in_order,largest_award
+repeat winners,"third key (B-016's rules, fixed tie-breaks)",with FFRDCs,38.89,47728502906.19,122719325455.42,2348,14908,,,,,,,,,,,,,
+repeat winners,"third key (B-016's rules, fixed tie-breaks)",without FFRDCs,38.89,47728502906.19,122719325455.42,2348,,,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,21.05,1348883000.83,6406706839.33,,,2012,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,34.14,1915191131.15,5609139470.56,,,2013,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,35.55,2265229668.41,6371795097.47,,,2014,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,31.39,1996566377.25,6359890573.04,,,2015,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,32.57,2088280818.19,6412104358.52,,,2016,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,29.87,2735971670.94,9160893979.8,,,2017,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,42.41,3451568725.66,8138177047.39,,,2018,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,42.46,3181304231.11,7493196422.9,,,2019,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,38.99,2610875076.92,6696447515.56,,,2020,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,34.27,3179791140.0,9277884358.19,,,2021,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,54.17,7289233929.41,13456976882.64,,,2022,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,33.67,4134730717.74,12279853784.31,,,2023,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,36.83,4240804470.51,11514512846.04,,,2024,,,,,,,,,,,,
+repeat winners by year,"third key (B-016's rules, fixed tie-breaks)",,53.83,7290071948.07,13541746279.67,,,2025,,,,,,,,,,,,
+repeat winners,"third key, full roll-up (B-022's rules, fixed tie-breaks)",with FFRDCs,36.29,44535837038.7,122719325455.42,1961,12110,,,,,,,,,,,,,
+repeat winners,"third key, full roll-up (B-022's rules, fixed tie-breaks)",without FFRDCs,36.29,44535837038.7,122719325455.42,1961,,,,,,,,,,,,,,
+repeat winners,1. fourth key with family shares,with FFRDCs,38.96,47805523869.1,122719325455.42,2350,14912,,,,,,,,,,,,,
+repeat winners,1. fourth key with family shares,without FFRDCs,38.96,47805523869.1,122719325455.42,2350,,,,,,,,,,,,,,
+repeat winners,2. full roll-up (Decision 50),with FFRDCs,36.4,44674099695.95,122719325455.42,1967,12126,,,,,,,,,,,,,
+repeat winners,2. full roll-up (Decision 50),without FFRDCs,36.4,44674099695.95,122719325455.42,1967,,,,,,,,,,,,,,
+repeat winners,3. the wrong predecessor (Decision 27),with FFRDCs,36.4,44674099695.95,122719325455.42,1967,12126,,,,,,,,,,,,,
+repeat winners,3. the wrong predecessor (Decision 27),without FFRDCs,36.4,44674099695.95,122719325455.42,1967,,,,,,,,,,,,,,
+repeat winners,4. B-016's routine items (Decision 31),with FFRDCs,36.4,44674099695.95,122719325455.42,1967,12126,,,,,,,,,,,,,
+repeat winners,4. B-016's routine items (Decision 31),without FFRDCs,36.4,44674099695.95,122719325455.42,1967,,,,,,,,,,,,,,
+repeat winners,5. state student-loan agencies count as firms (Decision 29),with FFRDCs,36.4,44674099695.95,122719325455.42,1967,12126,,,,,,,,,,,,,
+repeat winners,5. state student-loan agencies count as firms (Decision 29),without FFRDCs,36.4,44674099695.95,122719325455.42,1967,,,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,18.14,1251172494.76,6896130581.12,,,2012,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,30.92,1740362776.04,5628472340.84,,,2013,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,33.59,2111259722.32,6285683896.1,,,2014,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,28.19,1775829837.51,6299467551.32,,,2015,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,27.89,1835616154.2,6582502616.59,,,2016,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,27.5,2479027708.8,9016082913.53,,,2017,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,40.41,3291807215.14,8146072429.65,,,2018,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,37.9,2806776953.9,7404975163.17,,,2019,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,37.45,2559132305.85,6833240060.66,,,2020,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,30.48,2989399651.93,9808528458.67,,,2021,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,52.86,6977420985.36,13198605083.06,,,2022,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,32.29,3912317871.65,12116316397.85,,,2023,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,35.39,4010294323.63,11330827681.44,,,2024,,,,,,,,,,,,
+repeat winners by year,5. state student-loan agencies count as firms (Decision 29),,52.64,6933681694.86,13172420281.42,,,2025,,,,,,,,,,,,
+repeat winners,check: breaking at competitions (Decision 30),with FFRDCs,36.4,44674099695.95,122719325455.42,1967,12126,,,,,,,,,,,,,
+repeat winners,check: breaking at competitions (Decision 30),without FFRDCs,36.4,44674099695.95,122719325455.42,1967,,,,,,,,,,,,,,
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,3167861415.06,,,,,1,B.L. HARBERT HOLDINGS  L.L.C.,SRD8XK49KFY3,019:19AQMM,Y1AA,14,1,31.58,2017,2025,"NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE",CONT_AWD_19AQMM18C0242_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,3121469048.0,,,,,2,BCCG A JOINT VENTURE,VNQTYNAV9C25,070:70B01C,Y1PZ,7,0,62.7,2025,2025,"(blank), (blank), (blank), (blank), (blank), (blank), (blank)",CONT_AWD_70B01C25F00001121_7014_70B01C23D00000009_7014
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,2923055874.34,,,,,3,CADDELL CONSTRUCTION CO.  INC.,KJ1ZS574VV73,019:19AQMM,Y1AA,7,0,70.21,2022,2024,"NONE, NONE, NONE, NONE, NONE, NONE, NONE",CONT_AWD_19AQMM22C0162_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,1451499773.23,,,,,4,CADDELL CONSTRUCTION CO.  INC.,KJ1ZS574VV73,019:19AQMM,Y1AA,7,0,29.68,2016,2019,"NONE, NONE, NONE, NONE, NONE, NONE, NONE",CONT_AWD_SAQMMA16C0253_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,1348981935.27,,,,,5,HENSEL PHELPS CONSTRUCTION CO,H1KPDZLCMNR8,075:75N990,Y1JZ,6,1,61.36,2020,2024,"(blank), (blank), (blank), (blank), (blank), (blank)",CONT_AWD_75N99022F00003_7529_75N99019D00016_7529
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,1108034356.5,,,,,6,FISHER SAND & GRAVEL CO.,XAVBDA4D13N7,070:70B01C,Y1PZ,5,0,17.36,2020,2025,"(blank), (blank), (blank), (blank), (blank)",CONT_AWD_70B01C25F00001112_7014_70B01C23D00000010_7014
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,1072512469.0,,,,,7,BARNARD SPENCER JOINT VENTURE,US79M57E8DT9,070:70B01C,Y1PZ,5,0,18.37,2023,2025,"(blank), (blank), (blank), (blank), (blank)",CONT_AWD_70B01C25F00001008_7014_70B01C23D00000008_7014
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,992607701.0,,,,,8,HENSEL PHELPS CONSTRUCTION CO,H1KPDZLCMNR8,047:47PK01,Y1AZ,4,3,82.98,2019,2024,"NONE, NONE, NONE, NONE",CONT_AWD_47PK0122C0005_4740_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,916170718.95,,,,,9,CADDELL CONSTRUCTION CO.  INC.,KJ1ZS574VV73,019:AQMMA,Y1AA,6,0,34.27,2012,2014,"NONE, NONE, NONE, NONE, NONE, NONE",CONT_AWD_SAQMMA14C0193_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,908959653.82,,,,,10,B.L. HARBERT HOLDINGS  L.L.C.,SRD8XK49KFY3,019:AQMMA,Y1AA,7,1,26.39,2012,2015,"NONE, NONE, NONE, NONE, NONE, NONE, NONE",CONT_AWD_SAQMMA15C0103_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,396657981.73,,,,,11,GRUNLEY CONSTRUCTION CO.  INC.,R6CPWWDD4AM1,047:MK000,Z2AA,4,0,82.95,2013,2015,"NONE, NONE, NONE, NONE",CONT_AWD_GS11P14MMC0011_4740_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,354516231.37,,,,,12,HONEYWELL INTERNATIONAL INC.,YBVGQEYENNM6,047:47PM07,Z2AA,3,1,99.64,2021,2021,"(blank), (blank), (blank)",CONT_AWD_47PM0721F0110_4740_DEAM3609GO29035_8900
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,321158681.36,,,,,13,THE WHITING-TURNER CONTRACTING COMPANY,VEP4UN7LDMK5,070:70Z047,Y1JZ,11,2,36.74,2018,2022,"(blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank)",CONT_AWD_70Z04720FASTALA00_7008_70Z04718DWHITUR00_7008
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,314057498.1,,,,,14,GRANITE CONSTRUCTION COMPANY GUAM,J986JBNQMU99,069:690567,Y1LB,22,5,16.08,2016,2025,"NONE, NONE, NONE, NONE, NONE, NONE, (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), NONE, (blank), (blank), NONE",CONT_AWD_69056723C000008_6925_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,313078566.2,,,,,15,DESBUILD INCORPORATED,HL8UABMLULZ4,019:19AQMM,Y1AA,13,1,3.03,2016,2024,"SBP, NONE, SBA, (blank), (blank), (blank), NONE, (blank), SBP, NONE, NONE, (blank), (blank)",CONT_AWD_19AQMM18C0257_1900_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,312418238.0,,,,,16,CADDELL CONSTRUCTION CO.  INC.,KJ1ZS574VV73,070:70B01C,Y1PZ,3,1,57.5,2020,2022,"(blank), (blank), (blank)",CONT_AWD_70B01C22F00000428_7014_HSBP1017D00022_7014
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,303670594.43,,,,,17,BRASFIELD & GORRIE  L.L.C.,TWVGJRMK6Z78,047:47PE03,Y1AA,3,1,96.65,2021,2023,"NONE, NONE, NONE",CONT_AWD_47PE0323C0004_4740_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,288521442.45,,,,,18,ESTES BROTHERS CONSTRUCTION  INC,YKVNGM329N76,069:693C73,Y1LB,26,3,11.57,2016,2025,"SBA, HZC, SBA, SBA, SBA, NONE, NONE, SBA, SBA, SBA, SBA, HZC, SBA, SBA, SBA, (blank), SBA, SBA, (blank), (blank), SBA, SBA, SBA, NONE, NONE, NONE",CONT_AWD_693C7323C000018_6925_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,283851263.92,,,,,19,THE WHITING-TURNER CONTRACTING COMPANY,VEP4UN7LDMK5,070:70Z050,Y1JZ,5,0,97.72,2023,2025,"(blank), (blank), (blank), (blank), (blank)",CONT_AWD_70Z05025F43000004_7008_70Z04723DPCNI0006_7008
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,278343157.32,,,,,20,RQ-AECOM 2 JV,NZCHS2HHXKT9,070:70Z047,Y1JZ,4,0,34.27,2021,2023,"(blank), (blank), (blank), (blank)",CONT_AWD_70Z04722F43000006_7008_70Z04718DRQAECM00_7008
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,259964763.44,,,,,21,RICHARD GROUP LLC,S78JAMNYYF29,036:36C776,Y1DA,7,4,18.67,2022,2024,"SDVOSBC, SDVOSBC, SDVOSBC, SDVOSBC, SDVOSBC, SDVOSBC, SDVOSBC",CONT_AWD_36C77623C0115_3600_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,230339962.64,,,,,22,TECH2 SOLUTIONS,VFQ5KND77674,089:892331,Y1PZ,21,9,49.69,2016,2024,"SBA, SBA, SBA, SBA, SBA, SBA, SBA, SBA, SBA, SBA, SBA, (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank), (blank)",CONT_AWD_DEDT0013704_8900_DENA0003366_8900
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,226124241.5,,,,,23,OLGOONIK CORPORATION,R9JCCCG5ETB6,075:75N990,Y1JZ,52,46,9.59,2020,2025,"(blank), NONE, (blank), NONE, (blank), (blank), (blank), 8AN, 8AN, NONE, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, (blank), 8AN, 8AN, NONE, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, NONE, NONE, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, 8AN, (blank), NONE, (blank), (blank), 8AN, 8AN, NONE, 8AN, 8AN, 8AN",CONT_AWD_75N99024F00002_7529_75N99019D00028_7529
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,217873287.52,,,,,24,STEVE MANNING CONSTRUCTION INC.,JMASLMNX1R55,069:6982AF,Y1LB,11,1,11.42,2017,2025,"HZC, NONE, NONE, NONE, NONE, NONE, NONE, NONE, NONE, SBA, NONE",CONT_AWD_6982AF25C000009_6925_-NONE-_-NONE-
+the 25 largest repeat-winner runs,5. state student-loan agencies count as firms (Decision 29),,,215510630.56,,,,,25,OLDCASTLE MATERIALS  INC.,T4HSQYHSA1M4,069:690567,Y1LB,4,1,20.59,2022,2024,"(blank), (blank), (blank), NONE",CONT_AWD_69056723F00021N_6925_69056719D000006_6925

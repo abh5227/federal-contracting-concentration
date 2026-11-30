@@ -1,0 +1,113 @@
+version,group,ffrdcs,kept_share_by_dollars_pct,kept_dollars,new_award_dollars_passing_r1_r4,lead,note
+"third key (B-016's rules, fixed tie-breaks)","all groups, projects left out",with FFRDCs,46.21,1061321720748.11,2296625255187.33,,reproduction
+"third key (B-016's rules, fixed tie-breaks)","all groups, projects left out",without FFRDCs,46.12,1018844036959.03,2209013537894.59,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",services,with FFRDCs,42.27,754662717041.01,1785496372323.52,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",services,without FFRDCs,41.94,712185033251.93,1697996846132.71,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",supplies,with FFRDCs,60.33,299268240849.88,496015531460.86,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",supplies,without FFRDCs,60.35,299268240849.88,495903340358.92,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",seasonal,with FFRDCs,55.85,3648810735.59,6533065769.47,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",seasonal,without FFRDCs,55.85,3648810735.59,6533065769.47,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",other government,with FFRDCs,43.61,3741952121.63,8580285633.49,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",other government,without FFRDCs,43.61,3741952121.63,8580285633.49,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",projects,with FFRDCs,0.0,0,122719325455.42,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",projects,without FFRDCs,0.0,0,122719325455.42,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",all groups,with FFRDCs,43.87,1061321720748.11,2419344580642.76,,reproduction
+"third key (B-016's rules, fixed tie-breaks)",all groups,without FFRDCs,43.69,1018844036959.03,2331732863350.0,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)","all groups, projects left out",with FFRDCs,44.83,1047032062310.32,2335458268441.03,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)","all groups, projects left out",without FFRDCs,44.63,1003083355912.68,2247579905349.52,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",services,with FFRDCs,38.67,699548366767.6,1809053659541.17,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",services,without FFRDCs,38.09,655599660369.96,1721277622435.2,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",supplies,with FFRDCs,66.46,339097247257.51,510202885654.62,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",supplies,without FFRDCs,66.48,339097247257.51,510100559669.08,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",seasonal,with FFRDCs,56.08,4143551230.64,7389178095.63,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",seasonal,without FFRDCs,56.08,4143551230.64,7389178095.63,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",other government,with FFRDCs,48.15,4242897054.57,8812545149.61,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",other government,without FFRDCs,48.15,4242897054.57,8812545149.61,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",projects,with FFRDCs,0.0,0,123439419985.68,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",projects,without FFRDCs,0.0,0,123439419985.68,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",all groups,with FFRDCs,42.58,1047032062310.32,2458897688426.71,,reproduction
+"third key, full roll-up (B-022's rules, fixed tie-breaks)",all groups,without FFRDCs,42.31,1003083355912.68,2371019325335.2,,reproduction
+1. fourth key with family shares,"all groups, projects left out",with FFRDCs,47.44,1089507788843.43,2296625255187.34,,
+1. fourth key with family shares,"all groups, projects left out",without FFRDCs,47.4,1047030105054.35,2209013537894.59,,
+1. fourth key with family shares,services,with FFRDCs,43.54,777513282878.03,1785595526423.34,,
+1. fourth key with family shares,services,without FFRDCs,43.29,735035599088.95,1698096000232.53,,
+1. fourth key with family shares,supplies,with FFRDCs,61.47,305081616577.28,496339059025.74,,
+1. fourth key with family shares,supplies,without FFRDCs,61.48,305081616577.28,496226867923.8,,
+1. fourth key with family shares,seasonal,with FFRDCs,54.86,3352293566.21,6110384104.77,,
+1. fourth key with family shares,seasonal,without FFRDCs,54.86,3352293566.21,6110384104.77,,
+1. fourth key with family shares,other government,with FFRDCs,41.5,3560595821.91,8580285633.49,,
+1. fourth key with family shares,other government,without FFRDCs,41.5,3560595821.91,8580285633.49,,
+1. fourth key with family shares,projects,with FFRDCs,0.0,0,122719325455.42,,
+1. fourth key with family shares,projects,without FFRDCs,0.0,0,122719325455.42,,
+1. fourth key with family shares,all groups,with FFRDCs,45.03,1089507788843.43,2419344580642.75,,
+1. fourth key with family shares,all groups,without FFRDCs,44.9,1047030105054.35,2331732863350.01,,
+2. full roll-up (Decision 50),"all groups, projects left out",with FFRDCs,46.03,1075042413528.71,2335458268441.03,,
+2. full roll-up (Decision 50),"all groups, projects left out",without FFRDCs,45.88,1031093707131.07,2247579905349.52,,
+2. full roll-up (Decision 50),services,with FFRDCs,40.12,725852650114.21,1809150706126.47,,
+2. full roll-up (Decision 50),services,without FFRDCs,39.61,681903943716.57,1721374669020.5,,
+2. full roll-up (Decision 50),supplies,with FFRDCs,66.85,341313467106.4,510528498725.16,,
+2. full roll-up (Decision 50),supplies,without FFRDCs,66.87,341313467106.4,510426172739.62,,
+2. full roll-up (Decision 50),seasonal,with FFRDCs,54.94,3827483856.42,6966518439.79,,
+2. full roll-up (Decision 50),seasonal,without FFRDCs,54.94,3827483856.42,6966518439.79,,
+2. full roll-up (Decision 50),other government,with FFRDCs,45.94,4048812451.68,8812545149.61,,
+2. full roll-up (Decision 50),other government,without FFRDCs,45.94,4048812451.68,8812545149.61,,
+2. full roll-up (Decision 50),projects,with FFRDCs,0.0,0,123439419985.68,,
+2. full roll-up (Decision 50),projects,without FFRDCs,0.0,0,123439419985.68,,
+2. full roll-up (Decision 50),all groups,with FFRDCs,43.72,1075042413528.71,2458897688426.71,,
+2. full roll-up (Decision 50),all groups,without FFRDCs,43.49,1031093707131.07,2371019325335.2,,
+3. the wrong predecessor (Decision 27),"all groups, projects left out",with FFRDCs,46.59,1088020091661.41,2335458268441.03,,
+3. the wrong predecessor (Decision 27),"all groups, projects left out",without FFRDCs,46.45,1044071385263.77,2247579905349.52,,
+3. the wrong predecessor (Decision 27),services,with FFRDCs,40.41,731127986362.96,1809150706126.47,,
+3. the wrong predecessor (Decision 27),services,without FFRDCs,39.92,687179279965.32,1721374669020.5,,
+3. the wrong predecessor (Decision 27),supplies,with FFRDCs,68.29,348639903971.67,510528498725.16,,
+3. the wrong predecessor (Decision 27),supplies,without FFRDCs,68.3,348639903971.67,510426172739.62,,
+3. the wrong predecessor (Decision 27),seasonal,with FFRDCs,60.01,4180689825.77,6966518439.79,,
+3. the wrong predecessor (Decision 27),seasonal,without FFRDCs,60.01,4180689825.77,6966518439.79,,
+3. the wrong predecessor (Decision 27),other government,with FFRDCs,46.2,4071511501.01,8812545149.61,,
+3. the wrong predecessor (Decision 27),other government,without FFRDCs,46.2,4071511501.01,8812545149.61,,
+3. the wrong predecessor (Decision 27),projects,with FFRDCs,0.0,0,123439419985.68,,
+3. the wrong predecessor (Decision 27),projects,without FFRDCs,0.0,0,123439419985.68,,
+3. the wrong predecessor (Decision 27),all groups,with FFRDCs,44.25,1088020091661.41,2458897688426.71,,
+3. the wrong predecessor (Decision 27),all groups,without FFRDCs,44.03,1044071385263.77,2371019325335.2,,
+4. B-016's routine items (Decision 31),"all groups, projects left out",with FFRDCs,46.59,1088020091661.41,2335458268441.03,,
+4. B-016's routine items (Decision 31),"all groups, projects left out",without FFRDCs,46.45,1044071385263.77,2247579905349.52,,
+4. B-016's routine items (Decision 31),services,with FFRDCs,40.39,731082955022.23,1810258660271.61,,
+4. B-016's routine items (Decision 31),services,without FFRDCs,39.89,687134248624.59,1722482623165.64,,
+4. B-016's routine items (Decision 31),supplies,with FFRDCs,67.88,345399995115.24,508808175587.92,,
+4. B-016's routine items (Decision 31),supplies,without FFRDCs,67.9,345399995115.24,508705849602.38,,
+4. B-016's routine items (Decision 31),seasonal,with FFRDCs,98.51,7465630022.93,7578887431.89,,
+4. B-016's routine items (Decision 31),seasonal,without FFRDCs,98.51,7465630022.93,7578887431.89,,
+4. B-016's routine items (Decision 31),other government,with FFRDCs,46.2,4071511501.01,8812545149.61,,
+4. B-016's routine items (Decision 31),other government,without FFRDCs,46.2,4071511501.01,8812545149.61,,
+4. B-016's routine items (Decision 31),projects,with FFRDCs,0.0,0,123439419985.68,,
+4. B-016's routine items (Decision 31),projects,without FFRDCs,0.0,0,123439419985.68,,
+4. B-016's routine items (Decision 31),all groups,with FFRDCs,44.25,1088020091661.41,2458897688426.71,,
+4. B-016's routine items (Decision 31),all groups,without FFRDCs,44.03,1044071385263.77,2371019325335.21,,
+5. state student-loan agencies count as firms (Decision 29),"all groups, projects left out",with FFRDCs,46.59,1088020091661.41,2335458268441.03,lead number (Decision 28),
+5. state student-loan agencies count as firms (Decision 29),"all groups, projects left out",without FFRDCs,46.45,1044071385263.77,2247579905349.52,,
+5. state student-loan agencies count as firms (Decision 29),services,with FFRDCs,40.34,731082955022.23,1812087443545.9,,
+5. state student-loan agencies count as firms (Decision 29),services,without FFRDCs,39.85,687134248624.59,1724311406439.93,,
+5. state student-loan agencies count as firms (Decision 29),supplies,with FFRDCs,67.88,345399995115.24,508808175587.92,,
+5. state student-loan agencies count as firms (Decision 29),supplies,without FFRDCs,67.9,345399995115.24,508705849602.38,,
+5. state student-loan agencies count as firms (Decision 29),seasonal,with FFRDCs,98.51,7465630022.93,7578887431.89,,
+5. state student-loan agencies count as firms (Decision 29),seasonal,without FFRDCs,98.51,7465630022.93,7578887431.89,,
+5. state student-loan agencies count as firms (Decision 29),other government,with FFRDCs,58.3,4071511501.01,6983761875.32,,
+5. state student-loan agencies count as firms (Decision 29),other government,without FFRDCs,58.3,4071511501.01,6983761875.32,,
+5. state student-loan agencies count as firms (Decision 29),projects,with FFRDCs,0.0,0,123439419985.68,,
+5. state student-loan agencies count as firms (Decision 29),projects,without FFRDCs,0.0,0,123439419985.68,,
+5. state student-loan agencies count as firms (Decision 29),all groups,with FFRDCs,44.25,1088020091661.41,2458897688426.71,,
+5. state student-loan agencies count as firms (Decision 29),all groups,without FFRDCs,44.03,1044071385263.77,2371019325335.2,,
+check: breaking at competitions (Decision 30),"all groups, projects left out",with FFRDCs,44.17,1031512654901.84,2335458268441.03,,check only
+check: breaking at competitions (Decision 30),"all groups, projects left out",without FFRDCs,43.94,987563948504.2,2247579905349.52,,check only
+check: breaking at competitions (Decision 30),services,with FFRDCs,39.71,719792710764.43,1812628818018.75,,check only
+check: breaking at competitions (Decision 30),services,without FFRDCs,39.18,675844004366.79,1724852780912.78,,check only
+check: breaking at competitions (Decision 30),supplies,with FFRDCs,59.27,302685679480.9,510730735762.88,,check only
+check: breaking at competitions (Decision 30),supplies,without FFRDCs,59.28,302685679480.9,510628409777.34,,check only
+check: breaking at competitions (Decision 30),seasonal,with FFRDCs,97.49,4986598968.09,5114952784.08,,check only
+check: breaking at competitions (Decision 30),seasonal,without FFRDCs,97.49,4986598968.09,5114952784.08,,check only
+check: breaking at competitions (Decision 30),other government,with FFRDCs,57.96,4047665688.42,6983761875.32,,check only
+check: breaking at competitions (Decision 30),other government,without FFRDCs,57.96,4047665688.42,6983761875.32,,check only
+check: breaking at competitions (Decision 30),projects,with FFRDCs,0.0,0,123439419985.68,,check only
+check: breaking at competitions (Decision 30),projects,without FFRDCs,0.0,0,123439419985.68,,check only
+check: breaking at competitions (Decision 30),all groups,with FFRDCs,41.95,1031512654901.84,2458897688426.71,,check only
+check: breaking at competitions (Decision 30),all groups,without FFRDCs,41.65,987563948504.2,2371019325335.2,,check only
