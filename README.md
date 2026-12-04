@@ -4,9 +4,9 @@
 
 ## Abstract
 
-Studies of how much federal contract money goes to a few firms have focused on the Department of Defense. We build a comparable measure for the civilian agencies from every contract action on USAspending, FY2008 to FY2025, 88.8 million rows. A market is one agency buying one kind of product in one year. We score each market with the Herfindahl-Hirschman Index and count a market above 2,500 as highly concentrated. Firms are grouped into families by who owned them each year, using dated ownership changes. The share of civilian contract dollars in highly concentrated markets rose from 38.5% in FY2012 to 54.6% in FY2025 (39.8% to 53.9% with the Department of Energy's site contracts set aside). The 18-year rise is larger than shuffled orders of the same years produce, and the same rise appears at cutoffs of 1,800, 2,000 and 3,000. By dollars, a few programs carry most of it: Veterans Affairs' community care network, where two firms run the regions, and Energy's site management contracts, whose rise before FY2020 is mostly a change of product code. Without Veterans Affairs the rise is less than half as large and could be chance. Counted market by market, more markets became more concentrated than chance would produce, though many swing up and back. Concentrated money was competed as often as other money. Incumbents won 47% of new-contract dollars outside construction projects, and the share of dollars in awards with a single offer rose from 28% to 32% after FY2017, mostly in FY2019 to FY2023. A market's starting concentration predicts most of which markets rise; its other traits add little.
+Markets dominated by a few firms leave the government buyer with little ability to apply price pressure and offer no easy fallback. Studies of contract concentration focus on defense, so we measured it for civilian (non-defense) agencies in about 89 million contract records, fiscal years (FY) 2008 to 2025. Each market is one agency buying one kind of product, scored yearly with the Herfindahl-Hirschman Index (HHI). In FY08, 41.6 cents of every civilian contract dollar went to highly concentrated markets (HHI above 2,500). By FY25 it was 54.6 cents, mostly from one Veterans Affairs program that pays private doctors for veterans' care. Markets of $10 million or more became more concentrated, but only 1 in 7 markets rose and held a higher level. Concentrated markets were competed as often as others, but a yearly list of each agency's markets that a few firms control can show offices where to audit contract terms and controls.
 
-This abstract is from the final report, November 2026.
+This abstract is from the final report, December 2026.
 
 ## Project summary from the proposal
 
@@ -31,20 +31,49 @@ The proposal, with its references, is `docs/proposal/proposal_v10.md` (PDF: `rep
 | `docs/` | The proposal, the integrity report, the research note, the glossary, a guide to the decision log, and notes on the data stages and the choice of source |
 | `reports/` | PDFs of those documents, the summary tables the figures, dashboard and proposal read, the exploration tables and figures, the first report and presentation 2 |
 | `reports/exploration/` | The final results: the share of civilian dollars in highly concentrated markets by year, the family key that groups firms by owner each year, the one-bid lines and the share of new-contract dollars incumbents kept, with the rules and edit log behind them |
-| `tools/` | Builders for the glossary, the research note's appendix and the 297-column guide, and an optional writing-rule checker |
+| `tools/` | Builders for the glossary, the research note's appendix and the 297-column guide, an optional writing-rule checker, and the scripts that draw the final report's figures and run its checks |
+| `report_inputs/` | The checked result tables that the final report's figures and checks read, so they rebuild without the raw data |
+| `checks/` | The results of the final report's checks: the market paths against three ways of scrambling the years, the VA's outside-care HHI by year, the one-year jump example and the spending-growth rows |
+| `figures_v5/`, `figures_v7/` | The final report's figures: Figures 1 to 4 in `figures_v5/` and the appendix figures in `figures_v7/` |
 | `data/` | Not in git. The pipeline builds it on your machine. |
 
 ## Final results
 
-The final report cites these five files most.
+These files hold the final report's main results.
 
-- `reports/exploration/p60_results.csv`: the headline, the share of civilian dollars in markets above 2,500 by fiscal year under the fourth family key, with and without Energy's site contracts, and the checks run on it.
+- `report_inputs/B-027/b027_p3_series.csv`: the headline the final report prints, the share of civilian dollars in markets above 2,500 by fiscal year from FY2008 to FY2025, for all civilian agencies, without the VA, with Energy's site contracts set aside and without the federally funded research centers. From FY2012 on, its all-civilian and Energy-set-aside lines match `p60_results.csv` below in every year.
+- `reports/exploration/p60_results.csv`: the same share from FY2012 under the fourth family key, with and without Energy's site contracts, and the checks run on it.
 - `reports/exploration/p61_one_bid_lines.csv`: the share of awards and dollars with a single offer, by year, for each line and estimate.
 - `reports/exploration/p62_kept_by_group.csv`: the share of new-contract dollars the incumbent kept, by group of purchases, with and without federally funded research centers.
 - `reports/edit_log.md`: a walk from the raw award rows to each headline number, one step per rule or fix, with the number before and after.
 - `reports/exploration/rules.json`: the definition of every rule, measure and term the code uses.
 
 The final presentation is `reports/presentations/final_presentation_concentration_v44.pdf`, with the PowerPoint file, `final_presentation_concentration_v44.pptx`, beside it.
+
+## Rebuilding the final report's figures
+
+The final report's figures and checks come from the scripts in `tools/`, which read the result tables in `report_inputs/`. So they rebuild without the raw data, the 70 GB of disk or the pipeline, and need only the packages in `requirements.txt`.
+
+```bash
+python3.13 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+
+# The checks, into checks/. The appendix figures read the first two.
+.venv/bin/python tools/check_path_chance_v2.py     # about 5 minutes, for 60,000 scrambles
+.venv/bin/python tools/check_va_hhi_by_year.py
+.venv/bin/python tools/check_growth_rows.py
+# Figures 1 to 4, into figures_v5/
+.venv/bin/python tools/make_figure1_v5.py
+.venv/bin/python tools/make_figure2_v5.py
+.venv/bin/python tools/make_figure3_v5.py
+.venv/bin/python tools/make_figure4_v5.py          # about 2 minutes, for 20,000 shuffles
+# The appendix figures, into figures_v7/. This also loads make_appendix_figures_v6.py for the two diagrams.
+.venv/bin/python tools/make_appendix_figures_v7.py
+```
+
+The appendix script checks each value it draws against its source table or the number the report prints, and stops if one differs. `tools/make_report_figures.py` holds the rules the others share, such as the six market paths. `tools/check_path_chance.py` is the first version of the paths check, with 2,000 plain shuffles in place of 20,000, and its results stay in `checks/path_chance_checks.csv`. `tools/check_jump_example.py` traces the one-year jump in Section 3.2 from the raw contract rows, so it needs Stage 1 (below) built first.
+
+The figures are set in FreeSerif from GNU FreeFont, the TrueType version of the report's Times, which the scripts look for in `/usr/share/fonts/truetype/freefont/`. Without it, matplotlib falls back to its default font, so the text looks different and labels can shift. Each script rewrites its committed outputs, so check `git diff` after a rebuild.
 
 ## What you need
 
@@ -112,7 +141,7 @@ Without Stages 1 and 2, the dashboard tests skip and say why.
 3. **The research note, version 3.** `docs/research/government_documented_gaps_v3.md` (PDF: `reports/research/government_documented_gaps_v3.pdf`). What GAO, inspectors general and others have documented about gaps in this data.
 4. **The glossary.** `docs/glossary_v4.md` (PDF: `reports/glossary_v4.pdf`). Every term the project uses, with its official definition where one exists.
 5. **The decision log guide.** `docs/decision_log.md`. How the entries in `config/decisions.csv` are grouped, and which are the nine main decisions.
-6. **The first report.** `reports/report_v1/report_v1_final.pdf`. The first project report, whose abstract is above.
+6. **The first report.** `reports/report_v1/report_v1_final.pdf`. The first project report.
 7. **Presentation 2.** `reports/presentations/presentation2_concentration_v10.pptx` (PDF: `reports/presentations/presentation2_concentration_v10_preview.pdf`, speaker notes: `reports/presentations/presentation2_v10_speaker_guide.pdf`). Whether federal contract money is going to fewer companies.
 
 ## What is kept outside this repo
@@ -126,6 +155,7 @@ Earlier versions of the reports, the working notes and the code from the FY2025 
 - The summary of the first review of this repo, `docs/reviews/2026-10-07_github/summary.md`.
 - The review of the first report, `docs/reviews/2026-10-24_report_v1/`.
 - The pilot's git history, including commit `3fd729a`, which `docs/data_stages.md` names.
+- The pilot's working folders that wrote the result tables in `report_inputs/`, with their notes. The tables keep the folder names (`B-027`, `B-028`, `B-030`) and file names they had there, so the scripts can still read the pilot's copies when given its folder.
 - Saved copies of the outside sources the reports quote, kept in `data/external/` on the machine that built them. `config/benchmarks.csv` and `config/gov_sources.csv` give each source's address.
 
 ## License

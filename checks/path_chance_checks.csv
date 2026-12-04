@@ -1,0 +1,4 @@
+check,draws,markets,rose_held_actual,rose_held_mean,rose_held_2.5pct,rose_held_97.5pct,rose_held_max,p_rose_held,markets_above_chance,jump_actual,jump_mean,jump_2.5pct,jump_97.5pct,p_jump_as_few
+plain shuffle (as in the report),2000,6826,14.28,8.91,8.23,9.57,10.15,0.0004997501249375312,367,50.28,59.22,58.32,60.11,0.0004997501249375312
+"rotation: random start year, wrapping around",20000,6826,14.28,8.12,7.47,8.76,9.52,4.999750012499375e-05,421,50.28,57.38,56.52,58.26,4.999750012499375e-05
+three-year blocks reordered,20000,6826,14.28,9.4,8.79,10.02,10.58,4.999750012499375e-05,334,50.28,55.71,54.92,56.5,4.999750012499375e-05

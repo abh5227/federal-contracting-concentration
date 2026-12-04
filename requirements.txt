@@ -9,3 +9,7 @@ idna==3.20
 urllib3==2.8.0
 # Draws the exploration figures (tools/exploration_figures.py).
 matplotlib==3.11.2
+# Draws the final report's figures and runs its checks (tools/make_figure*_v5.py,
+# tools/make_appendix_figures_v7.py and tools/check_*.py), with matplotlib above.
+pandas==3.0.5
+numpy==2.5.3
